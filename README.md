@@ -1,2 +1,2 @@
-# Frontend-Projects
-Modern frontend projects built with HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, and shadcn/ui focused on responsive design, performance, and real-world applications.
+# responsive-image-slider
+A responsive image slider built with HTML, CSS, and JavaScript featuring smooth navigation, interactive controls, and modern UI design.
